@@ -1,4 +1,4 @@
-# FlowAffiliator Studio
+# ErwinAffiliator Studio
 
 Aplikasi web **Next.js + Tailwind CSS** siap deploy ke **Vercel** untuk merancang video affiliate (TikTok Shop, Shopee Video, Instagram Reels, YouTube Shorts) lengkap dengan:
 
